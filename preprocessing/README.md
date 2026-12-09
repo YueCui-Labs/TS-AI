@@ -11,7 +11,7 @@ dti_tract41_MSMAll.R.40k.func.gii
 
 ## Get the data
 
-The [imaging data access guide](DATA_ACCESS.md) lists the download or application portal for each cohort, the packages to select, and the references included in this repository. The [historical MATLAB drivers](historical/README.md) and [processing chain](PROVENANCE.md) document how the study generated each input.
+The [imaging data access guide](DATA_ACCESS.md) lists the download or application portal for each cohort, the packages to select, and the references included in this repository. The [processing chain](PROVENANCE.md) maps each input to its source and preprocessing command.
 
 For a new participant, start with their structural surfaces, clean resting-state time series and corrected diffusion data. Run the functional and diffusion workflows below, then align both outputs to the model grid. For existing HCP predictions, use the [released individual parcellations](https://github.com/YueCui-Labs/TS-AI/releases/tag/weights-v1.0.0).
 
@@ -29,15 +29,13 @@ python features.py --help
 | Dependency | Required for | Setup and checks |
 |---|---|---|
 | Python, NumPy, SciPy, NiBabel | All `features.py` commands | NumPy handles arrays, SciPy handles sparse matrices and MATLAB v5 interchange, NiBabel handles CIFTI-2, NIfTI and GIFTI. Install with the command above. |
-| MATLAB with `-batch` | `ica`, `filter`; historical ADNI reslice | Put `matlab` on PATH or set `MATLAB_BIN` to the executable. The GIG-ICA kernel uses base MATLAB linear algebra. Temporary MATLAB v5 files support arrays smaller than 2 GiB. Provide space in the OS temporary directory and sufficient RAM for dense time series and whitening. [MATLAB](https://www.mathworks.com/products/matlab.html) |
+| MATLAB with `-batch` | `ica`, `filter`, ADNI reslice | Put `matlab` on PATH or set `MATLAB_BIN` to the executable. The GIG-ICA kernel uses base MATLAB linear algebra. Temporary MATLAB v5 files support arrays smaller than 2 GiB. Provide space in the OS temporary directory and sufficient RAM for dense time series and whitening. [MATLAB](https://www.mathworks.com/products/matlab.html) |
 | BRANT | `filter` only | Add the BRANT directories containing `brant_get_intervals` and `brant_Filter_FFT_Butterworth` to MATLAB's startup path (e.g. set `MATLABPATH` before launching Python). Check both with `which` in a fresh MATLAB process. `filter_chunk.m` uses the FFT branch, type 0, and 1,024-column chunks. [BRANT](https://github.com/kbxu/brant) |
 | Connectome Workbench | Surface smoothing, MSMAll alignment, 32k→40k | Put `wb_command` on PATH. Required subcommands: `-cifti-smoothing` and `-metric-resample`. Check with `wb_command -version`. [Workbench](https://www.humanconnectome.org/software/connectome-workbench) |
 | FSL, including FDT and surface utilities | Tractography, grid alignment and ADNI warp | Source FSL's environment. Check `flirt`, `surf2surf`, `probtrackx2_gpu` and, for ADNI, `applywarp`. Supply bedpostX posterior samples (`merged` basename), brain mask and dyads; fitting bedpostX upstream is required if these are unavailable. Use the GPU binary compatible with your FSL build and NVIDIA driver. Set `PROBTRACKX_BIN` for a differently named executable. [FSL](https://fsl.fmrib.ox.ac.uk/fsl/docs/) |
 | TractSeg and its model weights | Creating individual 72-channel segmentations | Install TractSeg following its release instructions, including its PyTorch/runtime dependencies and pretrained segmentation weights. Make `TractSeg` available on PATH. Use bedpostX dyads as input and select the 72 bundles in TractSeg’s All ordering. [TractSeg installation](https://github.com/MIC-DKFZ/TractSeg) |
-| Tools for NIfTI and ANALYZE image | Historical ADNI reslice only | Add the MATLAB NIfTI toolbox providing `reslice_nii`, `load_nii` and `save_nii` to the MATLAB path. [NIfTI toolbox](https://www.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image) |
+| Tools for NIfTI and ANALYZE image | ADNI reslice only | Add the MATLAB NIfTI toolbox providing `reslice_nii`, `load_nii` and `save_nii` to the MATLAB path. [NIfTI toolbox](https://www.mathworks.com/matlabcentral/fileexchange/8797-tools-for-nifti-and-analyze-image) |
 | Bash and standard Unix utilities | Shell entry points | Bash, `mkdir`, `dirname`, `mktemp`, `rm` and `rmdir`. |
-
-The public adapters use NiBabel for cortical vertex indices and file I/O. The original extraction drivers used cifti-matlab, the MATLAB GIfTI toolbox and the MATLAB NIfTI toolbox. Use the latter for the ADNI reslice above. [cifti-matlab](https://github.com/Washington-University/cifti-matlab) · [GIfTI toolbox](https://github.com/gllmflndn/gifti)
 
 ## 1. Prepare the resting-state features
 

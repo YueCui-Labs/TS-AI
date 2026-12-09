@@ -14,7 +14,7 @@ See the [release notes](https://github.com/YueCui-Labs/TS-AI/releases/tag/weight
 
 To generate inputs for a new participant, start with the [imaging data access guide](preprocessing/DATA_ACCESS.md). It lists the HCP, CHCP and ADNI download or application portals, the scans and derivatives to select, and the reference files included here.
 
-Follow the [preprocessing instructions](preprocessing/README.md) to generate the 47 resting-state network maps and 41 tract connectivity maps for each hemisphere. The [processing chain](preprocessing/PROVENANCE.md) links each output to its inputs and study scripts.
+Follow the [preprocessing instructions](preprocessing/README.md) to generate the 47 resting-state network maps and 41 tract connectivity maps for each hemisphere. The [processing chain](preprocessing/PROVENANCE.md) lists the source data and processing commands for each output.
 
 ### Validation data paths
 
