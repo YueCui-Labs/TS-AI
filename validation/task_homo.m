@@ -1,8 +1,6 @@
 function [task_inhomo_avg] = task_homo(sub_list_file, indiv_dir, tfmri_dir, method, cifti_vert_LR_file, output_dir)
 % task inhomogeneity 
 % task_inhomo('list_tfmri.txt', '../HCP1200', 'data_tfMRI', 'ic_anat', 'result')
-addpath('/data0/user/cyli/matlab/GIFTI');
-addpath('/data0/user/cyli/matlab/cifti-matlab');
 
 task_num=7;
 task_list={'EMOTION','GAMBLING','LANGUAGE','MOTOR','RELATIONAL','SOCIAL','WM'};

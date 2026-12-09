@@ -8,40 +8,6 @@
          <Name><![CDATA[AnatomicalStructurePrimary]]></Name>
          <Value><![CDATA[CortexRight]]></Value>
       </MD>
-      <MD>
-         <Name><![CDATA[ParentProvenance]]></Name>
-         <Value><![CDATA[fsaverage.R.Glasser.32k_fs_LR.label.gii:
-/Applications/workbench/bin_macosx64/../macosx64_apps/wb_command.app/Contents/MacOS/wb_command -cifti-separate Q1-Q6_RelatedValidation210.CorticalAreas_dil_Final_Final_Areas_Group_Colors_with_Atlas_ROIs2.32k_fs_LR.dlabel.nii COLUMN -label CORTEX_LEFT ../../../fsaverage.L.Glasser.32k_fs_LR.label.gii -label CORTEX_RIGHT ../../../fsaverage.R.Glasser.32k_fs_LR.label.gii
-
-../neigh_indices/fs_LR-deformed_to-fsaverage.L.sphere.32k_fs_LR.surf.gii:
-wb_command -surface-sphere-project-unproject /media/myelin/tim/pipelinedevel/Pipelines/global/templates/standard_mesh_atlases/L.sphere.32k_fs_LR.surf.gii /media/myelin/tim/vertareascratch/data/base.sphere.surf.gii /media/myelin/tim/vertareascratch/data/MSMAll-to-fsaverage.L.sphere.surf.gii /media/myelin/tim/pipelinedevel/Pipelines/global/templates/standard_mesh_atlases/fs_LR-deformed_to-fsaverage.L.sphere.32k_fs_LR.surf.gii
-
-]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[ProgramProvenance]]></Name>
-         <Value><![CDATA[Connectome Workbench
-Type: Command Line Application
-Version: 1.5.0
-Qt Compiled Version: 5.7.0
-Qt Runtime Version: 5.7.0
-Commit: 76441605d20536d81034a64c9d34ec393aa528b9
-Commit Date: 2021-02-16 13:46:47 -0600
-Compiled with OpenMP: YES
-Compiler: g++ (/export/gcc-4.8.5/bin)
-Compiler Version: 4.8.5
-Compiled Debug: NO
-Operating System: Linux
-]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[Provenance]]></Name>
-         <Value><![CDATA[/share/soft/workbench/bin_rh_linux64/../exe_rh_linux64/wb_command -label-resample fsaverage.R.Glasser.32k_fs_LR.label.gii ../neigh_indices/fs_LR-deformed_to-fsaverage.L.sphere.32k_fs_LR.surf.gii ../neigh_indices/Sphere.642.surf.gii BARYCENTRIC fsaverage.R.Glasser.642.label.gii]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[WorkingDirectory]]></Name>
-         <Value><![CDATA[/n02dat01/users/cyli/HCP/wholebrain/indiv_RFNet/atlases]]></Value>
-      </MD>
    </MetaData>
    <LabelTable>
       <Label Key="0" Red="1" Green="1" Blue="1" Alpha="0"><![CDATA[???]]></Label>

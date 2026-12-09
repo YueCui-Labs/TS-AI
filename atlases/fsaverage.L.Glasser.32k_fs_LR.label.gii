@@ -8,37 +8,6 @@
          <Name><![CDATA[AnatomicalStructurePrimary]]></Name>
          <Value><![CDATA[CortexLeft]]></Value>
       </MD>
-      <MD>
-         <Name><![CDATA[ParentProvenance]]></Name>
-         <Value><![CDATA[Q1-Q6_RelatedValidation210.CorticalAreas_dil_Final_Final_Areas_Group_Colors_with_Atlas_ROIs2.32k_fs_LR.dlabel.nii:
-/home/brainmappers/workbench/fetchdir/wb_command.13192 -cifti-label-import 210V_MPM_with_Atlas_ROIs2.32k_fs_LR.dscalar.nii labels.txt 210V_MPM_with_Atlas_ROIs2.32k_fs_LR.dlabel.nii
-
-]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[ProgramProvenance]]></Name>
-         <Value><![CDATA[Connectome Workbench
-Type: Command Line Application
-Version: 1.5.0
-Qt Compiled Version: 5.7.0
-Qt Runtime Version: 5.7.0
-Commit: 76441605d20536d81034a64c9d34ec393aa528b9
-Commit Date: 2021-02-16 13:46:47 -0600
-Compiled with OpenMP: YES
-Compiler: clang++ (/usr/local/clang/4.0.0/bin)
-Compiler Version: 4.0.0
-Compiled Debug: NO
-Operating System: Apple OSX
-]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[Provenance]]></Name>
-         <Value><![CDATA[/Applications/workbench/bin_macosx64/../macosx64_apps/wb_command.app/Contents/MacOS/wb_command -cifti-separate Q1-Q6_RelatedValidation210.CorticalAreas_dil_Final_Final_Areas_Group_Colors_with_Atlas_ROIs2.32k_fs_LR.dlabel.nii COLUMN -label CORTEX_LEFT ../../../fsaverage.L.Glasser.32k_fs_LR.label.gii -label CORTEX_RIGHT ../../../fsaverage.R.Glasser.32k_fs_LR.label.gii]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[WorkingDirectory]]></Name>
-         <Value><![CDATA[/Users/lichengyi/PycharmProjects/Glasser_et_al_2016_HCP_MMP1.0_kN_RVVG/Q1-Q6_RelatedValidation210/MNINonLinear/fsaverage_LR32k]]></Value>
-      </MD>
    </MetaData>
    <LabelTable>
       <Label Key="0" Red="1" Green="1" Blue="1" Alpha="0"><![CDATA[???]]></Label>

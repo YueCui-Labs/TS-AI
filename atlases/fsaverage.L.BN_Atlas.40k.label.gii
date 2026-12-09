@@ -8,40 +8,6 @@
          <Name><![CDATA[AnatomicalStructurePrimary]]></Name>
          <Value><![CDATA[CortexLeft]]></Value>
       </MD>
-      <MD>
-         <Name><![CDATA[ParentProvenance]]></Name>
-         <Value><![CDATA[atlases/fsaverage.L.BN_Atlas.32k_fs_LR.label.gii:
-/DATA/232/lqcheng/software/workbench/bin_rh_linux64/../exe_rh_linux64/wb_command -label-resample /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/Native/average.L.BN_Atlas.native.label.gii /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/Native/average.L.sphere.reg.reg_LR.native.surf.gii /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/fsaverage_LR32k/average.L.sphere.32k_fs_LR.surf.gii BARYCENTRIC /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/fsaverage_LR32k/average.L.BN_Atlas.32k_fs_LR.label.gii -largest
-
-neigh_indices/fs_LR-deformed_to-fsaverage.L.sphere.32k_fs_LR.surf.gii:
-wb_command -surface-sphere-project-unproject /media/myelin/tim/pipelinedevel/Pipelines/global/templates/standard_mesh_atlases/L.sphere.32k_fs_LR.surf.gii /media/myelin/tim/vertareascratch/data/base.sphere.surf.gii /media/myelin/tim/vertareascratch/data/MSMAll-to-fsaverage.L.sphere.surf.gii /media/myelin/tim/pipelinedevel/Pipelines/global/templates/standard_mesh_atlases/fs_LR-deformed_to-fsaverage.L.sphere.32k_fs_LR.surf.gii
-
-]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[ProgramProvenance]]></Name>
-         <Value><![CDATA[Connectome Workbench
-Type: Command Line Application
-Version: 1.5.0
-Qt Compiled Version: 5.7.0
-Qt Runtime Version: 5.7.0
-Commit: 76441605d20536d81034a64c9d34ec393aa528b9
-Commit Date: 2021-02-16 13:46:47 -0600
-Compiled with OpenMP: YES
-Compiler: g++ (/export/gcc-4.8.5/bin)
-Compiler Version: 4.8.5
-Compiled Debug: NO
-Operating System: Linux
-]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[Provenance]]></Name>
-         <Value><![CDATA[/share/soft/workbench/bin_rh_linux64/../exe_rh_linux64/wb_command -label-resample atlases/fsaverage.L.BN_Atlas.32k_fs_LR.label.gii neigh_indices/fs_LR-deformed_to-fsaverage.L.sphere.32k_fs_LR.surf.gii neigh_indices/Sphere.40k.surf.gii BARYCENTRIC atlases/fsaverage.L.BN_Atlas.40k.label.gii]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[WorkingDirectory]]></Name>
-         <Value><![CDATA[/n02dat01/users/cyli/HCP/wholebrain/indiv_RFNet/GMFNet]]></Value>
-      </MD>
    </MetaData>
    <LabelTable>
       <Label Key="0" Red="0" Green="0" Blue="0" Alpha="0"><![CDATA[???]]></Label>

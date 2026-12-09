@@ -8,37 +8,6 @@
          <Name><![CDATA[AnatomicalStructurePrimary]]></Name>
          <Value><![CDATA[CortexLeft]]></Value>
       </MD>
-      <MD>
-         <Name><![CDATA[ParentProvenance]]></Name>
-         <Value><![CDATA[fsaverage.L.midthickness.32k_fs_LR.surf.gii:
-/DATA/232/lqcheng/software/workbench/bin_rh_linux64/../exe_rh_linux64/wb_command -surface-resample /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/Native/average.L.midthickness.native.surf.gii /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/Native/average.L.sphere.reg.reg_LR.native.surf.gii /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/fsaverage_LR32k/average.L.sphere.32k_fs_LR.surf.gii BARYCENTRIC /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/fsaverage_LR32k/average.L.midthickness.32k_fs_LR.surf.gii
-
-]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[ProgramProvenance]]></Name>
-         <Value><![CDATA[Connectome Workbench
-Type: Command Line Application
-Version: 1.5.0
-Qt Compiled Version: 5.7.0
-Qt Runtime Version: 5.7.0
-Commit: 76441605d20536d81034a64c9d34ec393aa528b9
-Commit Date: 2021-02-16 13:46:47 -0600
-Compiled with OpenMP: YES
-Compiler: clang++ (/usr/local/clang/4.0.0/bin)
-Compiler Version: 4.0.0
-Compiled Debug: NO
-Operating System: Apple OSX
-]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[Provenance]]></Name>
-         <Value><![CDATA[/Applications/workbench/bin_macosx64/../macosx64_apps/wb_command.app/Contents/MacOS/wb_command -metric-dilate fsaverage.L.Glasser_split.32k_fs_LR.func.gii fsaverage.L.midthickness.32k_fs_LR.surf.gii 20 fsaverage.L.Glasser_search_light_r20mm.32k_fs_LR.func.gii -nearest]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[WorkingDirectory]]></Name>
-         <Value><![CDATA[/Users/lichengyi/PycharmProjects/Glasser_et_al_2016_HCP_MMP1.0_kN_RVVG]]></Value>
-      </MD>
    </MetaData>
    <LabelTable>
       <Label Key="0" Red="1" Green="1" Blue="1" Alpha="0"><![CDATA[???]]></Label>

@@ -1,7 +1,5 @@
 function calc_func_anat_homo_pair(method, rfMRI_dir, dti_dir, indiv_dir, sub_list_file, saveflg)
 
-addpath('/data0/user/cyli/matlab/cifti-matlab');
-addpath('/data0/user/cyli/matlab/GIFTI');
 
 
 %% load reference (group) atlas
@@ -21,8 +19,6 @@ ref = [ref_L(atlas_mask_L); ref_R(atlas_mask_R)];
 
 %% write session
 session_list={'rfMRI_REST1_LR', 'rfMRI_REST1_RL', 'rfMRI_REST2_LR', 'rfMRI_REST2_RL'};
-%rfMRI_dir='~/HCP/HCP1200/HCP_retest_cpfmri'; % out-of-sample
-%dti_dir='~/HCP/HCP_retest';  % out-of-sample TODO
 %indiv_dir='../indiv_atlas/HCP1200';
 
 %% read start_L, count_L, vertlist_L, start_R, count_R, vertlist_R

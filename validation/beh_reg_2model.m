@@ -22,7 +22,6 @@ beh_sub_file='6Cat_sub1180.txt';
 repeat=100; kfold=5; lambda=1;
 output_dir='result';
 
-addpath('/data0/user/cyli/matlab/GIFTI');
 
 beh_sub_list = textscan(fopen(beh_sub_file), '%s');
 beh_sub_list = beh_sub_list{1};

@@ -12,9 +12,9 @@ shift
 sub_list_file=../sub_lists/sub_list_drt_rt.txt
 
 indiv_dir=../indiv_atlas/HCP1200
-tfmri_dir=/data0/user/cyli/HCP/HCP_retest/tfmri
+: "${TSAI_RETEST_TFMRI_DIR:?Set TSAI_RETEST_TFMRI_DIR to the participant data root}"
 
 cifti_vert_LR_file=cifti_vert_LR.mat
 output_dir=result
 
-matlab  -nodisplay -nosplash -r "task_homo('${sub_list_file}', '${indiv_dir}', '${tfmri_dir}', '${method}','${cifti_vert_LR_file}', '${output_dir}');exit"
+matlab  -nodisplay -nosplash -r "task_homo('${sub_list_file}', '${indiv_dir}', getenv('TSAI_RETEST_TFMRI_DIR'), '${method}','${cifti_vert_LR_file}', '${output_dir}');exit"

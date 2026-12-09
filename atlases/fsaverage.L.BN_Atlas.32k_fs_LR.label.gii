@@ -8,40 +8,6 @@
          <Name><![CDATA[AnatomicalStructurePrimary]]></Name>
          <Value><![CDATA[CortexLeft]]></Value>
       </MD>
-      <MD>
-         <Name><![CDATA[ParentProvenance]]></Name>
-         <Value><![CDATA[/DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/Native/average.L.BN_Atlas.native.label.gii:
-/DATA/232/lqcheng/software/workbench/bin_rh_linux64/../exe_rh_linux64/wb_command -gifti-label-add-prefix /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/Native/average.L.BN_Atlas.native.label.gii L_ /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/Native/average.L.BN_Atlas.native.label.gii
-
-/DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/Native/average.L.sphere.reg.reg_LR.native.surf.gii:
-/DATA/232/lqcheng/software/workbench/bin_rh_linux64/../exe_rh_linux64/wb_command -surface-sphere-project-unproject /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/Native/average.L.sphere.reg.native.surf.gii /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/fsaverage/average.L.sphere.164k_fs_L.surf.gii /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/fsaverage/average.L.def_sphere.164k_fs_L.surf.gii /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/Native/average.L.sphere.reg.reg_LR.native.surf.gii
-
-]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[ProgramProvenance]]></Name>
-         <Value><![CDATA[Connectome Workbench
-Type: Command Line Application
-Version: 1.2.3
-Qt Compiled Version: 4.8.4
-Qt Runtime Version: 4.8.4
-Commit: c170db0277de04cb8a5c04fdf96e45adcda47d6d
-Commit Date: 2016-08-23 19:08:10 -0500
-Compiled with OpenMP: YES
-Compiler: g++44 (/usr/bin)
-Compiler Version: 4.4.7
-Compiled Debug: NO
-Operating System: Linux
-]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[Provenance]]></Name>
-         <Value><![CDATA[/DATA/232/lqcheng/software/workbench/bin_rh_linux64/../exe_rh_linux64/wb_command -label-resample /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/Native/average.L.BN_Atlas.native.label.gii /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/Native/average.L.sphere.reg.reg_LR.native.surf.gii /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/fsaverage_LR32k/average.L.sphere.32k_fs_LR.surf.gii BARYCENTRIC /DATA/232/lqcheng/Human/HCP/05_subjects/average/MNILinear/fsaverage_LR32k/average.L.BN_Atlas.32k_fs_LR.label.gii -largest]]></Value>
-      </MD>
-      <MD>
-         <Name><![CDATA[WorkingDirectory]]></Name>
-         <Value><![CDATA[/DATA/232/lqcheng/Human/HCP/05_subjects]]></Value>
-      </MD>
    </MetaData>
    <LabelTable>
       <Label Key="0" Red="0" Green="0" Blue="0" Alpha="0"><![CDATA[???]]></Label>

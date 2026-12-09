@@ -52,7 +52,7 @@ def glm_group_size(method):
     topo_all_L, topo_all_R = [], []
     sex, age, rms, etiv, y = [], [], [], [], []
 
-    surf_dir = '/data0/share/projects/Cui_Group_Files/ADNI/data'
+    surf_dir = os.environ['TSAI_ADNI_SURFACE_DIR']
 
     for i, (sub_list_name, brev) in enumerate(sub_lists):
         sub_list = np.loadtxt(sub_list_name, dtype=str)
@@ -62,13 +62,7 @@ def glm_group_size(method):
             surf_area_L = "{}/{}/{}/T1w/fsaverage_LR32k/{}.L.midthickness_area.32k_fs_LR.surf.gii".format(surf_dir, brev, sub, sub)
             if not os.path.exists(surf_area_L):
                 surf_L = "{}/{}/{}/T1w/fsaverage_LR32k/{}.L.midthickness.32k_fs_LR.surf.gii".format(surf_dir, brev, sub, sub)
-                p = subprocess.Popen("wb_command -surface-vertex-areas {} {}".format(
-                    surf_L, surf_area_L),
-                    shell=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-                return_code = p.wait()
-                if return_code != 0:
-                    print('wb_command -surface-vertex-areas failed')
-                    exit(1)
+                subprocess.run(["wb_command", "-surface-vertex-areas", surf_L, surf_area_L], check=True)
 
             surf_area_L = surface.load_surf_data(surf_area_L).astype(np.float32)  #
 
@@ -81,13 +75,7 @@ def glm_group_size(method):
             surf_area_R = "{}/{}/{}/T1w/fsaverage_LR32k/{}.R.midthickness_area.32k_fs_LR.surf.gii".format(surf_dir, brev, sub, sub)
             if not os.path.exists(surf_area_R):
                 surf_R = "{}/{}/{}/T1w/fsaverage_LR32k/{}.R.midthickness.32k_fs_LR.surf.gii".format(surf_dir, brev, sub, sub)
-                p = subprocess.Popen("wb_command -surface-vertex-areas {} {}".format(
-                    surf_R, surf_area_R),
-                    shell=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
-                return_code = p.wait()
-                if return_code != 0:
-                    print('wb_command -surface-vertex-areas failed')
-                    exit(1)
+                subprocess.run(["wb_command", "-surface-vertex-areas", surf_R, surf_area_R], check=True)
 
             surf_area_R = surface.load_surf_data(surf_area_L).astype(np.float32)  #
 

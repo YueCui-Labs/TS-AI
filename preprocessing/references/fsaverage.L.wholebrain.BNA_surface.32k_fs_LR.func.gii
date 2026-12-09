@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<GIFTI xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://brainvis.wustl.edu/caret6/xml_schemas/GIFTI_Caret.xsd" Version="1" NumberOfDataArrays="1">
+   <MetaData>
+      <MD>
+         <Name>AnatomicalStructurePrimary</Name>
+         <Value>CortexLeft</Value>
+      </MD>
+      </MetaData>
+   <LabelTable>
+      <Label Key="0" Red="1" Green="1" Blue="1" Alpha="0">???</Label>
+   </LabelTable>
+<DataArray Intent="NIFTI_INTENT_NORMAL" DataType="NIFTI_TYPE_FLOAT32" ArrayIndexingOrder="RowMajorOrder" Dimensionality="1" Dim0="32492" Encoding="GZipBase64Binary" Endian="LittleEndian" ExternalFileName="" ExternalFileOffset="0">
+   <MetaData>
+      <MD>
+         <Name>Name</Name>
+         <Value>average_L_BN_Atlas</Value>
+      </MD>
+   </MetaData>
+   <Data>eJzt3VtOwzAQBdDujK2xdNQPJKh4JI7teeRc6UigNuM7Laj5gsfj/e3xq2f+evyMKpm1b1aV4jX5no47PWOn/Om0T5ddqvd/pvoOlfvrvS/VOlfqq+e8ZH/fM/fL2i3jZ1S2+69M94RHu6zuo0PsexF19ui5V3rs3nXnebvOOnPO6Fmrz1g5f9Xs6JlH5s6cN2vWjDlXZ1y5fvTakevOXgMZnU10XwCoouJnZ8V7gGr3L5Xuuc5Ex7odM3bK3i1jr2ydjuRuXY4mQ4dVPc6mw9kR546kynm7ztpxzuozVs5fNXvF3NHsmBc553XW1RlXrt95nYzlymcEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC5+b9VtXV837r9PHbbBwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgHE/Zdc5qxP92q5+7aJ7rfx5iO53do+OO3XY5267RHecsUd0vzv3j+422j261x06R3fq2DW6T8WOlfpFd8neK3On6B6ZumTqcdfzo3cHgEo+Pzez3MMAAAAAAAAAAAAAAAAAAAAAAAAAzNTx76z9lKOP//Z95N+kW5lOu+zcKSIddnjd5+vX1fq/pnL3r6na+zMVOz9Tra+IiIiIyO6suF+ePXPmvFmzZsy5OuPK9aPXjlx39pozzz/63CPP++85fz2+6veIerq+dx336rZTp3267NJhj+o7VO5ftXvF3hU7AwAAAAAAAAAAAAAAAAAAwD4fYQgATQ==</Data>
+</DataArray>
+</GIFTI>

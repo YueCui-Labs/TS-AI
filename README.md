@@ -8,7 +8,25 @@ Accurate mapping of brain functional subregions at an individual level is crucia
 - [Download the pretrained TS-AI weights](https://github.com/YueCui-Labs/TS-AI/releases/download/weights-v1.0.0/trained_models.zip) (1.19 GB).
 - [Download the individualized HCP parcellations](https://github.com/YueCui-Labs/TS-AI/releases/download/weights-v1.0.0/TSAI_indiv_parcellation_HCP1200.zip) (52.37 MB). This archive contains Glasser and Brainnetome parcellations for both hemispheres of 968 HCP participants.
 
-See the [release notes](https://github.com/YueCui-Labs/TS-AI/releases/tag/weights-v1.0.0) for archive contents and SHA-256 checksums.
+See the [release notes](https://github.com/YueCui-Labs/TS-AI/releases/tag/weights-v1.0.0) for archive contents.
+
+### Imaging data and preprocessing
+
+To generate inputs for a new participant, start with the [imaging data access guide](preprocessing/DATA_ACCESS.md). It lists the HCP, CHCP and ADNI download or application portals, the scans and derivatives to select, and the reference files included here.
+
+Follow the [preprocessing instructions](preprocessing/README.md) to generate the 47 resting-state network maps and 41 tract connectivity maps for each hemisphere. The [processing chain](preprocessing/PROVENANCE.md) links each output to its inputs and study scripts.
+
+### Validation data paths
+
+Run the cohort validation scripts from `validation/`. Set the following environment variables for the analyses you run.
+
+| Analysis | Variable | Directory contents |
+|---|---|---|
+| HCP retest functional and anatomical homogeneity | `TSAI_RETEST_RFMRI_DIR`, `TSAI_RETEST_DMRI_DIR` | Resting-state and diffusion derivatives, respectively, organized by participant |
+| HCP retest task homogeneity | `TSAI_RETEST_TFMRI_DIR` | One directory per participant containing task contrast CIFTIs |
+| ADNI parcel-size analysis | `TSAI_ADNI_SURFACE_DIR` | Surface derivatives organized by diagnostic group and participant |
+
+Add the [MATLAB GIfTI toolbox](https://github.com/gllmflndn/gifti) and [cifti-matlab](https://github.com/Washington-University/cifti-matlab) to the MATLAB search path before running MATLAB validation jobs. Batch jobs can inherit these directories through `MATLABPATH`.
 
 ### :books: Citation
 Please cite the [following paper](https://doi.org/10.1016/j.media.2024.103297) when using TS-AI:

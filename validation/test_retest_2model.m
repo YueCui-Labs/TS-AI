@@ -1,6 +1,4 @@
 function test_retest_2model(method, sub_list_file1, sub_list_file2)
-%test_retest('mmi_l0.04_w0.03', '/n02dat01/users/cyli/HCP/HCP_retest/sub.txt')
-addpath('/data0/user/cyli/matlab/GIFTI');
 
 sub_list1 = textscan(fopen(sub_list_file1),'%s');
 sub_list1 = sub_list1{1};

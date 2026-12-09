@@ -3,9 +3,7 @@
 """
 Created on Mon May 27 22:46:50 2019
 
-@author: Fenqiang Zhao, https://github.com/zhaofenqiang
-
-Contact: zhaofenqiang0221@gmail.com
+@author: Fenqiang Zhao
 """
 
 import torch

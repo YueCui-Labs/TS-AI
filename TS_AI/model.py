@@ -3,9 +3,7 @@
 """
 Created on 2023/06/25
 
-@author: Li Chengyi, https://github.com/li-chengyi
-
-Contact: lichengyi_bit@126.com
+@author: Li Chengyi
 
 """
 

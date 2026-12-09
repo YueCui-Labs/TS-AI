@@ -14,8 +14,8 @@ save=1
 
 sub_list_file=../sub_lists/sub_list_drt_rt.txt  # out-of-sample
 
-rfMRI_dir=/data0/user/cyli/HCP/HCP_retest/rfmri
-dti_dir=/data0/user/cyli/HCP/HCP_retest/dmri
+: "${TSAI_RETEST_RFMRI_DIR:?Set TSAI_RETEST_RFMRI_DIR to the participant data root}"
+: "${TSAI_RETEST_DMRI_DIR:?Set TSAI_RETEST_DMRI_DIR to the participant data root}"
 indiv_dir=../indiv_atlas/HCP1200
 
-matlab  -nodisplay -nosplash -r "calc_func_anat_homo_pair('$method','$rfMRI_dir','$dti_dir','$indiv_dir', '$sub_list_file', $save);exit"
+matlab  -nodisplay -nosplash -r "calc_func_anat_homo_pair('$method',getenv('TSAI_RETEST_RFMRI_DIR'),getenv('TSAI_RETEST_DMRI_DIR'),'$indiv_dir', '$sub_list_file', $save);exit"
